@@ -1,8 +1,6 @@
 # Sentinel
 
-**Automated peace of mind for managing course syllabi and deadlines**
-
-Sentinel is an academic calendar management application that helps university students automatically extract events from course syllabi and sync them to Google Calendar.
+Sentinel is a web application designed to help students organize their coursework, syncing with students’ Google Calendar to create automated schedules based on syllabi. By leveraging an LLM, the application will read, parse, and understand course syllabi, automatically extracting key information like assignments, exam dates, and grading policies.
 
 ## Features
 
