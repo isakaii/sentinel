@@ -2,7 +2,7 @@
 
 import Link from "next/link";
 import { usePathname } from "next/navigation";
-import { Grid3x3, Calendar } from "lucide-react";
+import { Grid3x3, Calendar, UserCircle } from "lucide-react";
 import { cn } from "@/lib/utils/cn";
 
 const tabs = [
@@ -15,6 +15,11 @@ const tabs = [
     name: "Event Timeline",
     href: "/events",
     icon: Calendar,
+  },
+  {
+    name: "Profile",
+    href: "/profile",
+    icon: UserCircle,
   },
 ];
 
